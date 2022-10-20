@@ -1,0 +1,18 @@
+# Welcome to the Easythreed X1 plus wiki!
+This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
+
+![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Front.png)
+![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Back.png)
+
+Bill of material: 
+* Original controller board
+* Raspberry Pi Zero W
+* Nema 17 (17HS3401) - 3x for X, Y and Z axis
+* Nema 17 pancake (17HS4026) - 1x for extruder 
+* E3D V6 hotend clone
+* PTFE tube 4/2mm 40cm 
+* Extruder
+  * 608ZZ bearing - 1x 
+  * MK8 hobbed pulley - 1x 
+  * M5 push-fit bowden connector - 1x 
+* 4010 axial fan - 1x for electronics cooling 
