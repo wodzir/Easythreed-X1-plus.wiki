@@ -9,10 +9,18 @@ Bill of material:
 * Raspberry Pi Zero W
 * Nema 17 (17HS3401) - 3x for X, Y and Z axis
 * Nema 17 pancake (17HS4026) - 1x for extruder 
-* E3D V6 hotend clone
+* E3D V6 hotend clone with fan
 * PTFE tube 4/2mm 40cm 
 * Extruder
   * 608ZZ bearing - 1x 
   * MK8 hobbed pulley - 1x 
   * M5 push-fit bowden connector - 1x 
+  * 3mm spring - 1x
 * 4010 axial fan - 1x for electronics cooling 
+* Endstop - 3x original 
+* GT2 belt 3mm: 
+  * around 40cm X axis
+  * around 50cm Y axis
+* Original idler pulley - 2x 
+* M8 threaded rod - around 20cm 
+* M8 nut - 1x
