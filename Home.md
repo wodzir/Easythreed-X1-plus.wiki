@@ -22,6 +22,7 @@ Bill of material:
   * around 40cm X axis
   * around 50cm Y axis
 * Original idler pulley - 2x 
+* GT2 6mm pulley 16 tooth 5mm bore - 2x 
 * M8 threaded rod - around 20cm 
 * M8 nut - 1x
 * Print bed 
