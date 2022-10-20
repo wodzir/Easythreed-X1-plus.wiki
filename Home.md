@@ -9,7 +9,7 @@ Bill of material:
 * Raspberry Pi Zero W
 * Nema 17 (17HS3401) - 3x for X, Y and Z axis
 * Nema 17 pancake (17HS4026) - 1x for extruder 
-* E3D V6 hotend clone with fan
+* E3D V6 hotend clone with fan (better with PTFE heatbreak than all-metal) 
 * PTFE tube 4/2mm 40cm 
 * Extruder
   * 608ZZ bearing - 1x 
