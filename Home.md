@@ -24,3 +24,13 @@ Bill of material:
 * Original idler pulley - 2x 
 * M8 threaded rod - around 20cm 
 * M8 nut - 1x
+* Print bed 
+  * Original lower bed
+  * Original spring - 4x 
+  * Original screw and nut - 4x 
+  * Original upper bed 
+  * Glass (120x100x3mm) - 1x 
+* X axis rod (original = 228mm) - 2x
+* Y axis rod (original = 203mm) - 4x 
+* Z axis rod (original = 213mm) - 2x 
+* Aluminium extrusion 2020 215mm - 1x 
