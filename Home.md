@@ -1,8 +1,10 @@
 # Welcome to the Easythreed X1 plus wiki!
 This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
 
-![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Easythreed%20X1%20plus%20v51%20front.png)
-![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Easythreed%20X1%20plus%20v51%20back.png)
+![Front view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Easythreed%20X1%20plus%20v52%20front.png)
+![Side view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Easythreed%20X1%20plus%20v52%20side.png)
+![Back view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Easythreed%20X1%20plus%20v52%20back.png)
+![Main body printed](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Main%20body%20printed.jpg)
 
 Bill of material: 
 * Original controller board
