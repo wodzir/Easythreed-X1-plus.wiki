@@ -36,6 +36,7 @@ Bill of material:
 * Z motion
   * M8 threaded rod - around 20cm 
   * M8 nut - 1x
+  * Motor coupler rigid 5/8mm 25mm long
 * Print bed 
   * Original lower bed
   * Original spring - 4x 
