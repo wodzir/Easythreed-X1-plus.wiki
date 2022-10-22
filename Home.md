@@ -43,3 +43,5 @@ Bill of material:
   * Original screw and nut - 4x 
   * Original upper bed 
   * Glass (120x100x3mm) - 1x 
+* M3 screw - many
+* M3 nut - many
