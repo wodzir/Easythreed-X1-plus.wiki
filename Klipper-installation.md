@@ -37,7 +37,7 @@ Installation:
 
 > 1. Type `cd ./klipper` 
 
-![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20menuconfig.PNG)
+![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20making%20menuconfig.PNG)
 > 2. Type `make menuconfig` there you must choose correct MCU type (AVR boards, Atmega 1284p) 
 
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20make%20menuconfig.PNG)
