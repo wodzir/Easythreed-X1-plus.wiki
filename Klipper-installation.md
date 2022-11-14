@@ -42,10 +42,10 @@ Installation:
 
 > 1. Open browser and type your Pi's hostname (raspberrypi.local if you didn't change it) 
 > 2. On left side find _Configuration_ folder, click on `printer.cfg` 
-> 3. Copy everything from my printer.cfg to this file
+> 3. Copy everything from my [printer.cfg](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Firmware/printer.cfg) to this file
 > 4. In PuTTy type: `ls /dev/serial/by-id/*`
 > 5. Copy the whole line in `printer.cfg` after MCU (to correct connection with board, only mark it in putty and ctrl+v in browser) 
-> 6. Type Save&Restart, choose Home folder and wait ... it should now start working (you can see temp) 
+> 6. Click _Save&Restart_, choose Home folder and wait ... it should now start working (you can see temp) 
 
 5. Motor direction configuration 
 
