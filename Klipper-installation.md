@@ -15,8 +15,10 @@ What will you need:
 Installation: 
 1. Raspberry Pi OS configuration 
 > 1. Insert micro SD card to computer, download Raspberry Pi Imager and select Raspberry Pi OS Lite 32 bit (or 64 bit if you have Pi 3/4)
+
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/Rpi%20imager.PNG)
 > 2. In _Advanced options_ you must set hostname (to connect from computer), enable SSH (and choose password autgentication), set username and password (which one you like) and configure wifi (wifi name, password and below country of your origin, mine is CZ as Czechia) 
+
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/Rpi%20imager%20setup.PNG)
 > 3. Click Save and then Write, wait the software to write image on SD card 
 > 4. Insert sd card to Raspberry Pi and wait it to boot (few minutes) 
@@ -34,12 +36,15 @@ Installation:
 3. Firmware configuration and flash
 
 > 1. Type `cd ./klipper` 
+
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20menuconfig.PNG)
 > 2. Type `make menuconfig` there you must choose correct MCU type (AVR boards, Atmega 1284p) 
+
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20make%20menuconfig.PNG)
 > 3. Press Q and then Y to save config
 > 4. Type: `make`
 > 5. Type: `avrdude -p atmega1284p -c arduino -b 57600 -P /dev/ttyUSB0 -U out/klipper.elf.hex`
+
 ![](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Klipper%20installation/klipper%20flash%20firmware.PNG)
 > 6. You should see flashed firmware like me
 
