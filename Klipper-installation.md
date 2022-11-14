@@ -1,4 +1,7 @@
 In this guide we will see how to make klipper on original board (ET4000). 
+*** 
+
+Tested on modified X1 (but board was original) with Raspberry Pi Zero W
 
 ***
 
