@@ -1,9 +1,7 @@
 # Welcome to the Easythreed X1 plus wiki!
 This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
 
-![Front view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20front.png)
-![Side view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20side.png)
-![Back view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20back.png)
+
 
 
 Bill of material: 
@@ -45,3 +43,12 @@ Bill of material:
   * Glass (120x100x3mm) - 1x 
 * M3 screw - many
 * M3 nut - many
+
+Frame: 
+Extruder: [Compact Bowden Extruder](![Front view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20front.png) ![Side view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20side.png) ![Back view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20back.png))
+
+
+Images: 
+![Front view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20front.png)
+![Side view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20side.png)
+![Back view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20back.png)
