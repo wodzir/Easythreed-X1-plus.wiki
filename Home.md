@@ -2,6 +2,12 @@
 This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
 
 
+[Images and prints page](https://github.com/wodzir/Easythreed-X1-plus/wiki/Images-and-prints)
+
+[Klipper instalations page](https://github.com/wodzir/Easythreed-X1-plus/wiki/Klipper-installation)
+
+**Instructions**
+
 **Frame**: 
 Begin with Z axis bottom, put it on rods (don't forget to add nuts into before). Then add it to frame front and back (nuts and Y bushings first) and screw it together with original M3 screw worms. Assembly Z carriage, put it on rods, add extrusion (printed/aluminium) and complete Z axis. Lastly assambly X axis and put it together. At the end complete X carriage with hotend.
 
