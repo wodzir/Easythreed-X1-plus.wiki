@@ -47,7 +47,7 @@ Bill of material:
 Frame: 
 
 Extruder: 
-[Compact Bowden Extruder](![Front view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20front.png) ![Side view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20side.png) ![Back view](https://github.com/wodzir/Easythreed-X1-plus/blob/main/Images/Screenshots/Easythreed%20X1%20plus%20v52%20back.png))
+[Compact Bowden Extruder](![Front view](https://www.thingiverse.com/thing:275593)
 
 
 Images: 
