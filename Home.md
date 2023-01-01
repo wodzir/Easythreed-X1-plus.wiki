@@ -47,7 +47,7 @@ Bill of material:
 Frame: 
 
 Extruder: 
-[Compact ](https://www.thingiverse.com/thing:275593)
+[Compact Bowden Extruder](https://www.thingiverse.com/thing:275593)
 
 
 Images: 
