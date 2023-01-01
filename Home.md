@@ -2,6 +2,8 @@
 This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
 
 
+[How to print position](https://github.com/wodzir/Easythreed-X1-plus/wiki/How-to-print-...)
+
 [Images and prints page](https://github.com/wodzir/Easythreed-X1-plus/wiki/Images-and-prints)
 
 [Klipper instalations page](https://github.com/wodzir/Easythreed-X1-plus/wiki/Klipper-installation)
