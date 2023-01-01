@@ -2,7 +2,18 @@
 This printer was Easythreed X1 but I took it, redraw it and completely upgrade it to new printer. 
 
 
+Frame: 
+Begin with Z axis bottom, put it on rods (don't forget to add nuts into before). Then add it to frame front and back (nuts and Y bushings first) and screw it together with original M3 screw worms. Assembly Z carriage, put it on rods, add extrusion (printed/aluminium) and complete Z axis. Lastly assambly X axis and put it together. At the end complete X carriage with hotend.
 
+Extruder: 
+[Compact Bowden Extruder](https://www.thingiverse.com/thing:275593)
+
+X carriage: 
+[X1 upgrade](https://www.thingiverse.com/thing:4877136)
+I used e3d_v6_carriage_holder_x4.stl and e3d_v6_holder_cap_x4_with_tab.stl from this guy. To tab I just add 12V 5015 blower to blow on the end of nozzle. CAREFUL! The blower is powerful and can cause high temp drops, so use silicone sock on heatblock to prevent it. 
+
+Electronics box: 
+It is designed to hold original board with Raspberry Pi Zero. You can use it without, but it will be hard with lack of any control options. You can add 40mm fan to cool down drivers on board. 
 
 Bill of material: 
 * Frame 
@@ -43,11 +54,6 @@ Bill of material:
   * Glass (120x100x3mm) - 1x 
 * M3 screw - many, I used socket cap type head but you can use any other, from 6mm to 40mm
 * M3 nut - many
-
-Frame: Begin with Z axis bottom, put it on rods (don't forget to add nuts into before). Then add it to frame front and back (nuts and Y bushings first) and screw it together with original M3 screw worms. Assembly Z carriage, put it on rods, add extrusion (printed/aluminium) and complete Z axis. Lastly assambly X axis and put it together. At the end complete X carriage with hotend.
-
-Extruder: 
-[Compact Bowden Extruder](https://www.thingiverse.com/thing:275593)
 
 
 Images: 
